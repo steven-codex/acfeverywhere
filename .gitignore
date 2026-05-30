@@ -1,0 +1,22 @@
+# Dependencies & build (app lives in proud-parsec/)
+proud-parsec/node_modules/
+proud-parsec/dist/
+proud-parsec/.astro/
+proud-parsec/.vercel/
+
+# Secrets — never commit
+proud-parsec/.env
+proud-parsec/.env.local
+proud-parsec/.env.production
+proud-parsec/.env.*.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*

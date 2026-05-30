@@ -1,0 +1,36 @@
+---
+import "../styles/global.css";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>ACF Everywhere SDK Demo</title>
+  </head>
+  <body class="bg-white text-zinc-900">
+    <main class="mx-auto max-w-3xl space-y-5 px-6 py-12">
+      <h1 data-acf="hero_title" class="text-3xl font-semibold">Default Hero Title</h1>
+      <p data-acf="hero_subtitle" class="text-zinc-700">
+        Default subtitle. This will be replaced by SDK if field exists.
+      </p>
+      <img
+        data-acf-image="hero_image"
+        src="https://placehold.co/800x320?text=Default+Image"
+        alt="Hero"
+        class="w-full rounded-lg border border-zinc-200"
+      />
+      <a
+        data-acf-link="cta_link"
+        href="#"
+        class="inline-flex rounded-lg bg-zinc-900 px-4 py-2 text-sm font-medium text-white"
+      >
+        CTA Link
+      </a>
+
+      <p class="text-sm text-zinc-500">Pasang publish token valid dari dashboard ke script berikut.</p>
+    </main>
+
+    <script src="/sdk.js" data-project-token="paste_publish_token_here" is:inline></script>
+  </body>
+</html>
